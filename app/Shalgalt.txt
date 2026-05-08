@@ -1,0 +1,40 @@
+1.a
+2.a
+3.d
+4.d
+5.a
+6.a
+7.a
+8.b
+9.b
+10.b
+11.a
+12.d
+13.c
+
+
+
+{2r buleg} 
+
+1. CSR- computriig ali boloh baga achaalluulah uuregtei web site luu oroh uyed ehelj html ee yavuulaad daraan achaalaldag  
+  SSR- ih achaalaltai baidag web siteluu orohod ehelj bolovruulchaad oroh bolomjtoi boldog 
+2.Next.js uureg:zurag oruulah uuregtei
+Next.js davuu tal:hurdan zurag avtomataar tohiruulna 
+3.Dynamic routing 
+import { useRouter } from 
+
+export default function Product() {
+  const { id } = router.query;
+
+  return <h1>Product ID: {id}</h1>;
+}
+4.local storage zovhon string hadgalna.
+5.etseg compenentiin update   function child compenet ruu damjuulna
+function compenent(){
+  const[set count] = usestate(0);
+  return<child ={setcount}>;
+  function child{set count}
+  return(
+    Change state
+  ) ;
+}
